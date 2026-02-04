@@ -1,0 +1,94 @@
+/* --- CSS VARIABLES & RESET --- */
+:root {
+    --bg-dark: #0a0f1c;
+    --bg-card: #111827;
+    --primary: #3b82f6;
+    --accent: #10b981;
+    --text-main: #f3f4f6;
+    --text-muted: #9ca3af;
+    --error: #ef4444;
+    --success: #22c55e;
+    --transition: all 0.3s ease;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: var(--bg-dark); color: var(--text-main); line-height: 1.6; scroll-behavior: smooth; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+main { display: block; } /* For older browsers */
+
+/* --- HEADER --- */
+header { background: rgba(10, 15, 28, 0.95); padding: 1rem 5%; position: sticky; top: 0; z-index: 1000; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1f2937; backdrop-filter: blur(10px); }
+.logo { font-size: 1.5rem; font-weight: 800; color: var(--text-main); letter-spacing: 1px; z-index: 1001; }
+.logo span { color: var(--primary); }
+nav ul { display: flex; gap: 2rem; }
+nav a { color: var(--text-muted); font-weight: 500; transition: var(--transition); padding-bottom: 0.25rem; border-bottom: 2px solid transparent; }
+nav a:hover, .nav-link.active-link { color: var(--primary); border-bottom-color: var(--primary); }
+.btn-cta { background: var(--primary); color: white; padding: 0.6rem 1.5rem; border-radius: 5px; font-weight: 600; transition: var(--transition); border: none; cursor: pointer; }
+.btn-cta:hover { background: #2563eb; transform: translateY(-2px); }
+.hamburger { display: none; background: none; border: none; cursor: pointer; z-index: 1001; }
+.hamburger .bar { display: block; width: 25px; height: 3px; margin: 5px auto; background-color: var(--text-main); transition: var(--transition); }
+
+/* --- HERO SECTION --- */
+.hero { min-height: 95vh; display: flex; align-items: center; justify-content: center; text-align: center; padding: 2rem 1rem; background: radial-gradient(circle at top, #1e293b 0%, var(--bg-dark) 70%); }
+.hero-content h1 { font-size: 3.5rem; margin-bottom: 1rem; line-height: 1.2; }
+.hero-content h1 span { background: linear-gradient(90deg, var(--primary), var(--accent)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero-content p { font-size: 1.2rem; color: var(--text-muted); max-width: 600px; margin: 0 auto 2rem auto; }
+
+/* --- SERVICES, ABOUT, CONTACT SECTIONS --- */
+.section-padding { padding: 5rem 10%; }
+.section-title { text-align: center; margin-bottom: 4rem; }
+.section-title h2 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+.section-title p { color: var(--accent); font-weight: 600; letter-spacing: 2px; text-transform: uppercase; }
+.services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.service-card { background: var(--bg-card); padding: 2.5rem; border-radius: 12px; border: 1px solid #1f2937; transition: var(--transition); }
+.service-card:hover { transform: translateY(-10px); border-color: var(--primary); box-shadow: 0 10px 30px rgba(59, 130, 246, 0.1); }
+.icon { font-size: 2rem; margin-bottom: 1.5rem; color: var(--primary); }
+.service-card h3 { margin-bottom: 1rem; font-size: 1.3rem; }
+.service-card p { color: var(--text-muted); font-size: 0.95rem; }
+#about p { color: var(--text-muted); max-width: 800px; margin: 0 auto; text-align: center; }
+
+/* --- STATS SECTION --- */
+.stats { background: #111827; display: flex; justify-content: space-around; padding: 4rem 10%; flex-wrap: wrap; gap: 2rem; text-align: center; border-top: 1px solid #1f2937; border-bottom: 1px solid #1f2937; }
+.stat-item h3 { font-size: 2.5rem; color: var(--text-main); }
+.stat-item p { color: var(--accent); font-weight: 500; }
+
+/* --- CONTACT SECTION & FORM --- */
+.contact-container { display: flex; flex-wrap: wrap; gap: 4rem; background: var(--bg-card); padding: 3rem; border-radius: 12px; border: 1px solid #1f2937; }
+.contact-info, .contact-form { flex: 1; min-width: 300px; }
+.contact-info h3 { font-size: 1.8rem; margin-bottom: 1rem; }
+.contact-details { margin-top: 2rem; }
+.detail-row { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; transition: var(--transition); }
+.detail-row:hover { color: var(--primary); transform: translateX(5px); }
+.detail-row span { transition: transform 0.3s ease; }
+.detail-row:hover span { transform: scale(1.2); }
+.form-group { margin-bottom: 1.5rem; position: relative; }
+.form-group label { display: block; margin-bottom: 0.5rem; color: var(--text-muted); font-size: 0.9rem; }
+.form-group input, .form-group textarea { width: 100%; padding: 0.8rem; background: var(--bg-dark); border: 1px solid #374151; border-radius: 6px; color: white; outline: none; transition: var(--transition); }
+.form-group input:focus, .form-group textarea:focus { border-color: var(--primary); }
+.validation-error { color: var(--error); font-size: 0.8rem; padding-top: 0.25rem; }
+input.invalid, textarea.invalid { border-color: var(--error); }
+#form-feedback { padding: 1rem; margin-bottom: 1.5rem; border-radius: 6px; text-align: center; display: none; }
+#form-feedback.success { background-color: var(--success); color: white; display: block; }
+#form-feedback.error { background-color: var(--error); color: white; display: block; }
+
+/* --- FOOTER --- */
+footer { background: #05080f; padding: 3rem 5%; text-align: center; color: #6b7280; font-size: 0.9rem; border-top: 1px solid #1f2937; }
+footer p { margin: 0; }
+
+/* --- ANIMATIONS --- */
+.animate-on-scroll { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
+.animate-on-scroll.is-visible { opacity: 1; transform: translateY(0); }
+
+/* --- RESPONSIVE DESIGN --- */
+@media (max-width: 768px) {
+    header { padding: 1rem 2rem; }
+    .hero-content h1 { font-size: 2.5rem; }
+    .section-padding { padding: 4rem 1.5rem; }
+    .client-portal { display: none; }
+    .hamburger { display: block; }
+    .nav-menu { position: fixed; top: 0; right: -100%; width: 100%; height: 100vh; background: var(--bg-dark); flex-direction: column; justify-content: center; align-items: center; transition: var(--transition); gap: 3rem; display: flex; }
+    .nav-menu.active { right: 0; }
+    .nav-menu a { color: var(--text-main); font-size: 1.5rem; }
+    .stats { flex-direction: column; align-items: center; }
+}

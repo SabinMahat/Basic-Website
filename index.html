@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IronClad Security | Next-Gen Protection</title>
+    
+    <!-- SEO & Social Meta Tags -->
+    <meta name="description" content="IronClad Security offers comprehensive protection with advanced cybersecurity, AI surveillance, and elite physical guarding. Secure your assets with our 24/7 AI-driven monitoring.">
+    <meta property="og:title" content="IronClad Security | Next-Gen Protection">
+    <meta property="og:description" content="Uncompromising security for a connected world.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.ironcladsecurity.com">
+    <!-- <meta property="og:image" content="https://www.ironcladsecurity.com/og-image.jpg"> -->
+    
+    <!-- Favicon (replace with your actual favicon file) -->
+    <!-- <link rel="icon" type="image/png" href="/favicon.png"> -->
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">IRON<span>CLAD</span></div>
+        <nav role="navigation">
+            <ul class="nav-menu">
+                <li><a href="#hero" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="btn-cta client-portal">Client Portal</button>
+        <button class="hamburger" aria-label="Open navigation menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </header>
+
+    <main role="main">
+        <!-- Hero Section (Home) -->
+        <section id="hero" class="hero observed-section">
+            <div class="hero-content animate-on-scroll">
+                <h1>Uncompromising Security for a <br><span>Connected World</span></h1>
+                <p>From advanced cybersecurity to physical guarding, we protect your assets with 24/7 AI-driven monitoring and elite response teams.</p>
+                <button class="btn-cta" style="padding: 1rem 2.5rem; font-size: 1.1rem;">Get Protected Now</button>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="section-padding observed-section">
+            <div class="section-title animate-on-scroll">
+                <p>Our Expertise</p>
+                <h2>Comprehensive Protection</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card animate-on-scroll">
+                    <div class="icon">🛡️</div>
+                    <h3>Cyber Security</h3>
+                    <p>Proactive threat hunting, penetration testing, and 24/7 SOC monitoring to keep your digital infrastructure safe.</p>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="icon">👁️</div>
+                    <h3>AI Surveillance</h3>
+                    <p>Next-gen CCTV systems with anomaly detection for automated perimeter defense.</p>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="icon">👮</div>
+                    <h3>Physical Guarding</h3>
+                    <p>Elite, highly trained security personnel for corporate, event, and VIP protection.</p>
+                </div>
+                <div class="service-card animate-on-scroll">
+                    <div class="icon">🔐</div>
+                    <h3>Access Control</h3>
+                    <p>Biometric and smart-card systems to ensure only authorized personnel can access sensitive areas.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding observed-section">
+            <div class="section-title animate-on-scroll">
+                <p>Our Mission</p>
+                <h2>Who We Are</h2>
+            </div>
+            <p class="animate-on-scroll">
+                Founded in 2020, IronClad Security was built on the principle of proactive protection. Our team consists of industry veterans from cybersecurity, military, and intelligence backgrounds, bringing a wealth of experience to protect our clients' most valuable assets.
+            </p>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="stat-item animate-on-scroll">
+                <h3>500+</h3>
+                <p>Clients Protected</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3>24/7</h3>
+                <p>Active Monitoring</p>
+            </div>
+            <div class="stat-item animate-on-scroll">
+                <h3>0s</h3>
+                <p>Breach Tolerance</p>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section-padding observed-section">
+            <div class="section-title animate-on-scroll">
+                <h2>Secure Your Future</h2>
+            </div>
+            <div class="contact-container animate-on-scroll">
+                <div class="contact-info">
+                    <h3>Contact Us</h3>
+                    <p class="text-muted">Reach out for a confidential consultation regarding your security needs.</p>
+                    <div class="contact-details">
+                        <div class="detail-row"><span>📍</span> 123 Cyber Blvd, Tech City</div>
+                        <div class="detail-row"><span>📞</span> +1 (800) 555-0199</div>
+                        <div class="detail-row"><span>✉️</span> secure@ironclad.com</div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form id="contact-form" action="#" method="POST">
+                        <div id="form-feedback"></div>
+                        <div class="form-group">
+                            <label for="full-name">Full Name</label>
+                            <input type="text" id="full-name" name="fullName" placeholder="John Doe" required>
+                            <div class="validation-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="company-email">Company Email</label>
+                            <input type="email" id="company-email" name="email" placeholder="john@company.com" required>
+                            <div class="validation-error"></div>
+                        </div>
+                        <div class="form-group">
+                            <label for="security-needs">Security Needs</label>
+                            <textarea id="security-needs" name="securityNeeds" rows="4" placeholder="Describe your requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-cta" style="width: 100%;">Request Consultation</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo">
+        <p>&copy; 2026 IronClad Security Systems. All rights reserved.</p>
+        <p style="margin-top: 10px; font-size: 0.8rem; color: #4b5563;">Privacy Policy | Terms of Service</p>
+    </footer>
+
+    <!-- Deferred JavaScript for better performance -->
+    <script defer src="script.js"></script>
+</body>
+</html>
